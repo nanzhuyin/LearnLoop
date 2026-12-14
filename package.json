@@ -1,0 +1,40 @@
+{
+  "name": "learnloop",
+  "version": "2.6.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --watch src/server.mjs",
+    "build": "vite build && node scripts/bundle.mjs && node scripts/import-assets.mjs",
+    "start": "node --env-file-if-exists=.env dist-server/server.mjs",
+    "check": "node --test checks/workflow.test.mjs"
+  },
+  "dependencies": {
+    "@astryxdesign/core": "0.7.17",
+    "@astryxdesign/theme-neutral": "0.7.17",
+    "@fontsource-variable/inter": "^5.2.8",
+    "@fontsource-variable/manrope": "^5.2.8",
+    "@heroicons/react": "^2.2.0",
+    "@langchain/core": "^1.0.0",
+    "@langchain/langgraph": "^1.0.0",
+    "@stylexjs/stylex": "0.19.2",
+    "@tesseract.js-data/chi_sim": "1.0.0",
+    "@tesseract.js-data/chi_tra": "1.0.0",
+    "@tesseract.js-data/eng": "1.0.0",
+    "fflate": "0.8.4",
+    "lucide-react": "^0.577.0",
+    "pdfjs-dist": "6.5.438",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tesseract.js": "6.0.1"
+  },
+  "devDependencies": {
+    "@astryxdesign/cli": "0.7.17",
+    "@vitejs/plugin-react": "^5.1.0",
+    "esbuild": "^0.27.0",
+    "vite": "^7.3.0"
+  }
+}
